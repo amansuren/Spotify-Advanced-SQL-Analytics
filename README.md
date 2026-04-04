@@ -1,2 +1,2 @@
-# 🎧 Spotify Data Analytics Project using Advanced SQL
-> This project demonstrates how to convert raw Spotify dataset into a relational database and perform advanced SQL analysis. It highlights data cleaning, transformation, and analytical querying to answer real-world business questions.
+# 🎧 Spotify Advanced SQL Analytics: Data Modeling, ETL & Business Insights
+> A comprehensive SQL project focused on data modeling, ETL pipeline design, and advanced analytics. The project converts denormalized CSV data into fact and dimension tables, performs data quality checks, and applies complex SQL queries to generate meaningful business insights related to music streaming trends and user engagement.
